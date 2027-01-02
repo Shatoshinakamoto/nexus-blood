@@ -1,0 +1,7 @@
+verdict: fail
+exit_code: 1
+duration_s: 0.139
+passed: 
+failed: 
+skipped: 
+summary: Saved results of the af355d14 run on Linux, printed not re-run: 117 files pass, 2 hold no tests, skill_drift 20 pass 2 fail (both also fail on dev without PR 2); 4 files passed on rerun after running out of memory.

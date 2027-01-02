@@ -1,0 +1,36 @@
+{
+  "area": "seed-v0030-linux",
+  "branch_or_pr": "claude/project-thread-usvjvd",
+  "commit": "fdf42b5",
+  "date_utc": "2027-01-02T18:26:03.501473+00:00",
+  "duration_s": 0.139,
+  "exit_code": 1,
+  "files": {
+    "RUN.md": {
+      "bytes": 837,
+      "sha256": "b51ae33f59dca89097d2bf581d9f42fb3c8bc7675887a0deb900fae6b85fb6c8"
+    },
+    "command.txt": {
+      "bytes": 32,
+      "sha256": "300a490202b88ae163d054551ef27deb252573f386f246e112e14ae1f0bcc902"
+    },
+    "environment.md": {
+      "bytes": 146,
+      "sha256": "1625ae085ab5f06b4cbfe4a6cef12d8fa7d2c39b916ddb031fef7d3be8f44a10"
+    },
+    "logs/output.log": {
+      "bytes": 21199,
+      "sha256": "92fec116f2b29625df4214b4115ab3d8f13263afd0cc808b61e6e181cdbd2f7f"
+    },
+    "results/summary.txt": {
+      "bytes": 297,
+      "sha256": "1234b87695d86ca55f65a29ccdf483b5cc37c35feb275bf92d3127a1ee18ba7f"
+    }
+  },
+  "machine": "cloud",
+  "previous_manifest_sha256": "bc7a0c02c5186c1feff54b4566431e07a9827876d205cc50ef4ca0704736d788",
+  "previous_run_id": "2027-01-02_151606Z_nxh-w9-13-win-smoke_2b467e2",
+  "run_id": "2027-01-02_182603Z_seed-v0030-linux_fdf42b5",
+  "schema": "nexus.history-test.manifest.v1",
+  "verdict": "fail"
+}

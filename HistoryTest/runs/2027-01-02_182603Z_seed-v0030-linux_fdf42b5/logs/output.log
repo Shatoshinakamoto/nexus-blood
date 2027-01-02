@@ -1,0 +1,274 @@
+== pinned seed archive
+634709a5df3dcea0b6922ad6d48c426cfe92987f1457c4a13e678ab4915cf1ab  b.tgz
+== compiler built by the seed
+blood 0.0.29 (#71607c1d, store vintage #0a10e4f8)
+== first pass, one process per test file (exit code, file)
+0 compiler/dev_arm64/codesig_tests.blood
+0 compiler/dev_arm64/fault_tests.blood
+0 compiler/dev_arm64/macho_tests.blood
+0 compiler/dev_arm64/provision_tests.blood
+2 compiler/dev_arm64/verify_tests.blood
+0 compiler/dev_arm64/runtime_tests.blood
+0 compiler/dev_arm64/worker_tests.blood
+0 compiler/query/bake_vm_tests.blood
+0 compiler/query/box_into_inner_tests.blood
+0 compiler/query/cache/borrow_digest_tests.blood
+0 compiler/query/cache/ancestor_subset_tests.blood
+0 compiler/query/cache/facts_tests.blood
+0 compiler/query/cache/memo_shrink_tests.blood
+0 compiler/query/cache/log_tests.blood
+0 compiler/query/cache/pack_io_lru_tests.blood
+0 compiler/query/cache/splice_tests.blood
+0 compiler/query/cache/resident_tests.blood
+0 compiler/query/cache/std_proofs_determinism_tests.blood
+0 compiler/query/cache/std_targets_tests.blood
+0 compiler/query/cache/std_proofs_tests.blood
+0 compiler/query/cache/verdict_tests.blood
+0 compiler/query/close/body_store_tests.blood
+0 compiler/query/close/c_symbol_tests.blood
+0 compiler/query/close/cohort_link_tests.blood
+0 compiler/query/close/csym_reach_tests.blood
+0 compiler/query/close/delta_decode_tests.blood
+0 compiler/query/close/delta_meta_tests.blood
+0 compiler/query/close/graph_tests.blood
+0 compiler/query/close/delta_tests.blood
+0 compiler/query/close/link_delta_tests.blood
+0 compiler/query/close/snapshot_wire_tests.blood
+0 compiler/query/close/provider_cycle_tests.blood
+0 compiler/query/close/test_schema_tests.blood
+0 compiler/query/close/vm_diag_flags_tests.blood
+0 compiler/query/close_error_names_tests.blood
+0 compiler/query/close/target_prune_tests.blood
+0 compiler/query/closed_nominal_keys_tests.blood
+0 compiler/query/close_finish_tests.blood
+2 compiler/query/fixture_tests.blood
+0 compiler/query/dag_programs_tests.blood
+0 compiler/query/form_scan_tests.blood
+0 compiler/query/fork_close_tests.blood
+0 compiler/query/frontier_tests.blood
+0 compiler/query/intern_dense_tests.blood
+0 compiler/query/inst_shared_tests.blood
+0 compiler/query/intern_lazy_tests.blood
+0 compiler/query/quote_helpers_tests.blood
+0 compiler/query/reach/reach_tests.blood
+0 compiler/query/proof_scratch_tests.blood
+0 compiler/query/scc_ring_tests.blood
+0 compiler/query/scc_tests.blood
+0 compiler/query/session/borrowed_tests.blood
+0 compiler/query/session/check_build_parity_tests.blood
+0 compiler/query/session/close_tests.blood
+0 compiler/query/session/const_check_tests.blood
+0 compiler/query/session/cutoff_tests.blood
+0 compiler/query/session/dot_hint_tests.blood
+0 compiler/query/session/heads_tests.blood
+0 compiler/query/session/observe_fault_tests.blood
+0 compiler/query/session/privacy_seal_tests.blood
+0 compiler/query/session/proof_reads_tests.blood
+0 compiler/query/stage/body/layout_tests.blood
+0 compiler/query/session/release_tests.blood
+0 compiler/query/stage/body_tests.blood
+0 compiler/query/stage/derive_helper_reach_tests.blood
+0 compiler/query/stage/derive_items_tests.blood
+0 compiler/query/stage/deriver_stub_tests.blood
+0 compiler/query/stage/deriver_bare_tests.blood
+0 compiler/query/stage/entry_needs_tests.blood
+0 compiler/query/stage/expand_variant_tests.blood
+0 compiler/query/stage/expand_tests.blood
+0 compiler/query/stage/export_sig_tests.blood
+0 compiler/query/stage/host_reach_tests.blood
+137 compiler/query/stage/host_triple_tests.blood
+0 compiler/query/stage/impl_demand_tests.blood
+0 compiler/query/stage/method_history_tests.blood
+0 compiler/query/stage/nominal_tests.blood
+0 compiler/query/stage/receiver_tests.blood
+0 compiler/query/stage/nopad_tests.blood
+0 compiler/query/stage/shared_tests.blood
+0 compiler/query/stage/thread_wire_tests.blood
+0 compiler/query/stage/spine_tests.blood
+0 compiler/query/stage/types_tests.blood
+0 compiler/query/stage_inst_demand_tests.blood
+0 compiler/query/stage_inst_asserts_tests.blood
+0 compiler/query/stage_inst_slice_to_vec_tests.blood
+137 compiler/query/stage_inst_tests.blood
+0 compiler/query/stage_unit_tests.blood
+0 compiler/query/wave/access_units_tests.blood
+0 compiler/query/wave/ebr_mt_tests.blood
+0 compiler/query/wave/dag_gate_tests.blood
+0 compiler/query/wave/foreign_readers_tests.blood
+0 compiler/query/wave/engine_commit_tests.blood
+0 compiler/query/wave/graph_tests.blood
+0 compiler/query/wave/lazy_facet_tests.blood
+0 compiler/query/wave/link_fresh_calls_tests.blood
+0 compiler/query/wave/link_replay_tests.blood
+0 compiler/query/wave/prior_obs_seed_tests.blood
+0 compiler/query/wave/readonly_tests.blood
+0 compiler/query/wave/selection_cutoff_tests.blood
+137 compiler/query/wave/work_budget_tests.blood
+0 compiler/query/wire_variant_lock_tests.blood
+0 compiler/query/wave/sig_decode_cache_tests.blood
+0 compiler/store_v2/admit_tests.blood
+0 compiler/store_v2/cold_build_tests.blood
+0 compiler/store_v2/backing_tests.blood
+0 compiler/store_v2/disk_tests.blood
+0 compiler/store_v2/compact_tests.blood
+0 compiler/store_v2/forest_tests.blood
+0 compiler/store_v2/heads_tests.blood
+0 compiler/store_v2/open_session_lock_tests.blood
+0 compiler/store_v2/radix_lookup_tests.blood
+0 compiler/store_v2/soundness_tests.blood
+0 compiler/store_v2/store_tests.blood
+0 compiler/store_v2/std_genesis_tests.blood
+0 compiler/store_v2/wal_tests.blood
+0 compiler/own/strict_tests.blood
+0 std/core_tests.blood
+137 compiler/drive/query_v2_tests.blood
+1 compiler/drive/skill_drift_tests.blood
+== files killed for memory (137), rerun alone
+0 compiler/query/stage/host_triple_tests.blood
+0 compiler/query/stage_inst_tests.blood
+0 compiler/query/wave/work_budget_tests.blood
+0 compiler/drive/query_v2_tests.blood
+== skill_drift failures (this tree)
+  fail cases=1: blood trap: assertion_failed in blood:blood.drive.sd_run_install_case at compiler/drive/skill_drift_tests.blood:1505
+  fail cases=1: blood failure: assert failed in blood:blood.drive.skill drift: SKILL.md install versions match .github/release/seed.json (compiler/drive/skill_drift_tests.blood:1196)
+listed=0 picked=22 executed=22 passed=20 failed=2 skipped=0 refused=0
+== skill_drift failures (dev d5894982, without PR 2)
+  fail cases=1: blood trap: assertion_failed in blood:blood.drive.sd_run_install_case at compiler/drive/skill_drift_tests.blood:1505
+  fail cases=1: blood failure: assert failed in blood:blood.drive.skill drift: SKILL.md install versions match .github/release/seed.json (compiler/drive/skill_drift_tests.blood:1196)
+listed=0 picked=22 executed=22 passed=20 failed=2 skipped=0 refused=0
+== SHA-256 of the raw logs
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_dev_arm64_codesig_tests.blood.log
+5f45ab3c3387035709bbf5d46aec27e0384afc9dbff7b6e664010fa409ab26d8  ./compiler_dev_arm64_fault_tests.blood.log
+ae8c1362cca1f159b990ff7cf14137fa71df14af3a631067b83e734df9a5f5b0  ./compiler_dev_arm64_macho_tests.blood.log
+4faa3f39dd4d63b5c626180db42253280fe5a0f6d027783a722329cefb48affe  ./compiler_dev_arm64_provision_tests.blood.log
+77b9d89e71b112e2d9392fa1824b4133e6eff29b7bcea19cc07fbc792cc69cf4  ./compiler_dev_arm64_runtime_tests.blood.log
+e45958842a383cc5e2739a93ccb66fd3923137aee91378316d5b8998f849c4e7  ./compiler_dev_arm64_verify_tests.blood.log
+eeb38ae8bd51e3b3fb25443cc1f4542527a95050c18e86dc80c2788fba4f33b9  ./compiler_dev_arm64_worker_tests.blood.log
+0f1dfe36c97748f151709dad2323269e421c2f0ec6b87ab045acedd306cadc58  ./compiler_drive_query_v2_tests.blood.log
+4873f384b98807d72148cb4c5b688a44ce99a1014628afed8c3ab0b993cbaf07  ./compiler_drive_skill_drift_tests.blood.log
+87f9c9f8ebf6bb4f03fcf4b0d9d650683f321be1c5d5ead8fb21ac6b8b150f44  ./compiler_own_strict_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_bake_vm_tests.blood.log
+5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6  ./compiler_query_box_into_inner_tests.blood.log
+6b9426dcbc4297f3b9e0cde90e8e585c3fd1a51a0d1285f18de23f06a485a5a3  ./compiler_query_cache_ancestor_subset_tests.blood.log
+ae8c1362cca1f159b990ff7cf14137fa71df14af3a631067b83e734df9a5f5b0  ./compiler_query_cache_borrow_digest_tests.blood.log
+5e1fcb4fb2473c0bf8e9babe84b46b0038789ac3ee33abbb1489430daf364f05  ./compiler_query_cache_facts_tests.blood.log
+1ebe74e1754bf205734b86c3f28d11035c94b2a61cbc895fa76f768755eb211d  ./compiler_query_cache_log_tests.blood.log
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_query_cache_memo_shrink_tests.blood.log
+6b9426dcbc4297f3b9e0cde90e8e585c3fd1a51a0d1285f18de23f06a485a5a3  ./compiler_query_cache_pack_io_lru_tests.blood.log
+9545fd914bf68f4490dd0413c3616af4f86ec025eb1df6b8272d72cfb38595b6  ./compiler_query_cache_resident_tests.blood.log
+77b9d89e71b112e2d9392fa1824b4133e6eff29b7bcea19cc07fbc792cc69cf4  ./compiler_query_cache_splice_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_cache_std_proofs_determinism_tests.blood.log
+501400d69803eb4e2986e48df7a8a5aa2cb020c562cf6b1c6fd55e9cf3374a73  ./compiler_query_cache_std_proofs_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_cache_std_targets_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_cache_verdict_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_close_body_store_tests.blood.log
+8dce026364e752ccb21bcd7d7d85f49dc4875343c31b4804b9bed2d16179d8eb  ./compiler_query_close_c_symbol_tests.blood.log
+02154ecc142fb7f2a36f7bd0e985c21cbb40f322a0e7376c9b0eb17b35035962  ./compiler_query_close_cohort_link_tests.blood.log
+e91f803d0fef914399c6f6b42c813f8a4eab6c78a2387653fb19d7c35a252fd0  ./compiler_query_close_csym_reach_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_close_delta_decode_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_close_delta_meta_tests.blood.log
+e2914a7b77f3779b01a75fd17d13f150330ea17901d8ec5652de27f8b05bf2f4  ./compiler_query_close_delta_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_close_error_names_tests.blood.log
+c27bfdde1daa730319777e25b2fdc6940d8caa84d3474d40d788f5d78e54f9e5  ./compiler_query_close_finish_tests.blood.log
+4faa3f39dd4d63b5c626180db42253280fe5a0f6d027783a722329cefb48affe  ./compiler_query_close_graph_tests.blood.log
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_query_close_link_delta_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_close_provider_cycle_tests.blood.log
+e91f803d0fef914399c6f6b42c813f8a4eab6c78a2387653fb19d7c35a252fd0  ./compiler_query_close_snapshot_wire_tests.blood.log
+ae8c1362cca1f159b990ff7cf14137fa71df14af3a631067b83e734df9a5f5b0  ./compiler_query_close_target_prune_tests.blood.log
+26bbf5f344fb3b973ae317f94bb8f39a23ac4c0e16f2df7b0996c984d7a41471  ./compiler_query_close_test_schema_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_close_vm_diag_flags_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_closed_nominal_keys_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_dag_programs_tests.blood.log
+e45958842a383cc5e2739a93ccb66fd3923137aee91378316d5b8998f849c4e7  ./compiler_query_fixture_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_fork_close_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_form_scan_tests.blood.log
+19befc754b4872a59914751f8ebfcc6d6b49284c3447dc199f1f41eb50b20641  ./compiler_query_frontier_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_inst_shared_tests.blood.log
+5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6  ./compiler_query_intern_dense_tests.blood.log
+eeb38ae8bd51e3b3fb25443cc1f4542527a95050c18e86dc80c2788fba4f33b9  ./compiler_query_intern_lazy_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_proof_scratch_tests.blood.log
+9545fd914bf68f4490dd0413c3616af4f86ec025eb1df6b8272d72cfb38595b6  ./compiler_query_quote_helpers_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_reach_reach_tests.blood.log
+77c494011faf8cfe82d78f133a8c999b5d10308deb693fb71e69433ea5b40d42  ./compiler_query_scc_ring_tests.blood.log
+9545fd914bf68f4490dd0413c3616af4f86ec025eb1df6b8272d72cfb38595b6  ./compiler_query_scc_tests.blood.log
+77c494011faf8cfe82d78f133a8c999b5d10308deb693fb71e69433ea5b40d42  ./compiler_query_session_borrowed_tests.blood.log
+6b9426dcbc4297f3b9e0cde90e8e585c3fd1a51a0d1285f18de23f06a485a5a3  ./compiler_query_session_check_build_parity_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_session_close_tests.blood.log
+77b9d89e71b112e2d9392fa1824b4133e6eff29b7bcea19cc07fbc792cc69cf4  ./compiler_query_session_const_check_tests.blood.log
+e21e26df976957d61de2af93284a32f10be9174a65656ea94314b1cd7652d03a  ./compiler_query_session_cutoff_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_session_dot_hint_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_session_heads_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_session_observe_fault_tests.blood.log
+4d16e90a96d9bfaa20a931f8650b14adc7ffb489c9fc20841f3a0c122c125c89  ./compiler_query_session_privacy_seal_tests.blood.log
+02154ecc142fb7f2a36f7bd0e985c21cbb40f322a0e7376c9b0eb17b35035962  ./compiler_query_session_proof_reads_tests.blood.log
+8dce026364e752ccb21bcd7d7d85f49dc4875343c31b4804b9bed2d16179d8eb  ./compiler_query_session_release_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_stage_body_layout_tests.blood.log
+bbdb95133112deb98dcf922e7a848ea38dc47d185c287d2b90356c74fd551ae9  ./compiler_query_stage_body_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_stage_derive_helper_reach_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_stage_derive_items_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_stage_deriver_bare_tests.blood.log
+5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6  ./compiler_query_stage_deriver_stub_tests.blood.log
+ece35ee7d89cccb437eea29f77cc47934412e345db4dac71cad3ef1b6956cb9b  ./compiler_query_stage_entry_needs_tests.blood.log
+4d16e90a96d9bfaa20a931f8650b14adc7ffb489c9fc20841f3a0c122c125c89  ./compiler_query_stage_expand_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_stage_expand_variant_tests.blood.log
+5e1fcb4fb2473c0bf8e9babe84b46b0038789ac3ee33abbb1489430daf364f05  ./compiler_query_stage_export_sig_tests.blood.log
+61e785eb2988154605e06191badc53b6b117c273853e6b1ba1240f022c381aed  ./compiler_query_stage_host_reach_tests.blood.log
+e91f803d0fef914399c6f6b42c813f8a4eab6c78a2387653fb19d7c35a252fd0  ./compiler_query_stage_host_triple_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_stage_impl_demand_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_stage_inst_asserts_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_stage_inst_demand_tests.blood.log
+5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6  ./compiler_query_stage_inst_slice_to_vec_tests.blood.log
+61b271395f88a4ac9c7dfcb3bec5c1896ae89e992b98309fae734fee5b5d1327  ./compiler_query_stage_inst_tests.blood.log
+7dbf43975fecf483118481f4c00debd5ce77164f44eeed2f2b9be5eced5aa818  ./compiler_query_stage_method_history_tests.blood.log
+77b9d89e71b112e2d9392fa1824b4133e6eff29b7bcea19cc07fbc792cc69cf4  ./compiler_query_stage_nominal_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_stage_nopad_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_stage_receiver_tests.blood.log
+e91f803d0fef914399c6f6b42c813f8a4eab6c78a2387653fb19d7c35a252fd0  ./compiler_query_stage_shared_tests.blood.log
+d27f1f3f0ef84ba3cb5031228a18c55c9e2fcb64216825d6f943a918bfaa8526  ./compiler_query_stage_spine_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_stage_thread_wire_tests.blood.log
+0eb0c30e308a0ba7d30da7e65d0c1270517ce78f37358aeabad7a0e12f71ec51  ./compiler_query_stage_types_tests.blood.log
+eeb38ae8bd51e3b3fb25443cc1f4542527a95050c18e86dc80c2788fba4f33b9  ./compiler_query_stage_unit_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_wave_access_units_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_wave_dag_gate_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_wave_ebr_mt_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./compiler_query_wave_engine_commit_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_query_wave_foreign_readers_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_wave_graph_tests.blood.log
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_query_wave_lazy_facet_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_wave_link_fresh_calls_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_wave_link_replay_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_wave_prior_obs_seed_tests.blood.log
+4c2eabde2b2c6ed23cb07e1bdf930513258dd46f03745deb5de00b0915235961  ./compiler_query_wave_readonly_tests.blood.log
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_query_wave_selection_cutoff_tests.blood.log
+501400d69803eb4e2986e48df7a8a5aa2cb020c562cf6b1c6fd55e9cf3374a73  ./compiler_query_wave_sig_decode_cache_tests.blood.log
+ece35ee7d89cccb437eea29f77cc47934412e345db4dac71cad3ef1b6956cb9b  ./compiler_query_wave_work_budget_tests.blood.log
+be40a7f0edb61b48b216dbe2330b559458d46548439cb6e801d285b16941b322  ./compiler_query_wire_variant_lock_tests.blood.log
+77b9d89e71b112e2d9392fa1824b4133e6eff29b7bcea19cc07fbc792cc69cf4  ./compiler_store_v2_admit_tests.blood.log
+beb63b637795b1ca348139dfd0220e5fe93d37d7a5dc594e54e6ba4f36f01e2a  ./compiler_store_v2_backing_tests.blood.log
+65c6a806717c1dbb762cc663843be671af23260e19009d126a1cef547ed82c1e  ./compiler_store_v2_cold_build_tests.blood.log
+4faa3f39dd4d63b5c626180db42253280fe5a0f6d027783a722329cefb48affe  ./compiler_store_v2_compact_tests.blood.log
+8dce026364e752ccb21bcd7d7d85f49dc4875343c31b4804b9bed2d16179d8eb  ./compiler_store_v2_disk_tests.blood.log
+5a936ed1cb1c3225467947d2fd901078a0089449ce6264eddfd80c35dc3f0ec6  ./compiler_store_v2_forest_tests.blood.log
+4faa3f39dd4d63b5c626180db42253280fe5a0f6d027783a722329cefb48affe  ./compiler_store_v2_heads_tests.blood.log
+4ea16190bcb9a0ee293a37f4c4e5fd389c11fd370b863e0cff21b469bfc54202  ./compiler_store_v2_open_session_lock_tests.blood.log
+6b9426dcbc4297f3b9e0cde90e8e585c3fd1a51a0d1285f18de23f06a485a5a3  ./compiler_store_v2_radix_lookup_tests.blood.log
+5e1fcb4fb2473c0bf8e9babe84b46b0038789ac3ee33abbb1489430daf364f05  ./compiler_store_v2_soundness_tests.blood.log
+e5bc93cacb443dfb67b92f19b2b626ac6582a9e57172dc6b9cef6b33508f8b98  ./compiler_store_v2_std_genesis_tests.blood.log
+2ec2ca75cc31b025213f5e72b47617c7e4756080142195b69ae7a6f4bebd301f  ./compiler_store_v2_store_tests.blood.log
+e22a567fbc6b8c3692c9992cd39ca78e3556f9aca5276485b5d4286030a544d2  ./compiler_store_v2_wal_tests.blood.log
+664793efa38f3a93ca0213374097e03ea910cb2fab606f273480cc463118ba7c  ./std_core_tests.blood.log
+== the script that printed this
+#!/bin/sh
+# Print the saved results of the PR 2 verification run (produced earlier the same day; nothing is re-run here).
+set -eu
+cd /dev/shm/seed
+echo "== pinned seed archive"; sha256sum b.tgz
+echo "== compiler built by the seed"; ./blood-pr --version
+echo "== first pass, one process per test file (exit code, file)"; cat test.sum
+echo "== files killed for memory (137), rerun alone"; cat oom.sum
+echo "== skill_drift failures (this tree)"; grep -E "fail cases|listed=" logs/compiler_drive_skill_drift_tests.blood.log
+echo "== skill_drift failures (dev d5894982, without PR 2)"; grep -E "fail cases|listed=" base-drift.log
+echo "== SHA-256 of the raw logs"; (cd logs && sha256sum ./*.log)
+echo "== the script that printed this"; cat "$0"
+# The archived verdict must match the tests: two of them fail, so exit non-zero.
+exit 1
