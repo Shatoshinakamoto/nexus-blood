@@ -1,0 +1,36 @@
+{
+  "area": "nxh-w9-13-win-smoke",
+  "branch_or_pr": "main",
+  "commit": "3eae723",
+  "date_utc": "2027-01-02T15:15:39.237808+00:00",
+  "duration_s": 0.105,
+  "exit_code": 1,
+  "files": {
+    "RUN.md": {
+      "bytes": 845,
+      "sha256": "13c03d7fc92b2727c53c95680e85e895b5522e0d37e1ac237929c89b50d45928"
+    },
+    "command.txt": {
+      "bytes": 840,
+      "sha256": "f89ae8701e93e8d782b889821094e837755f0cd4c6ae74427ac539faab7d737e"
+    },
+    "environment.md": {
+      "bytes": 143,
+      "sha256": "146d4c5b0d78f7e5115e29268a263c5780e262fc7440658b01c9bc23a457b071"
+    },
+    "logs/output.log": {
+      "bytes": 339,
+      "sha256": "773cfbcad542163a11df306e40d72d735656e7a2277372402639c06e50433294"
+    },
+    "results/summary.txt": {
+      "bytes": 309,
+      "sha256": "f35dfb07f9b309316f816098894c1c49654250e490aa3074d66782f89824c6a4"
+    }
+  },
+  "machine": "user-pc-windows",
+  "previous_manifest_sha256": "d4c313dffb52ee2c1c2ca95154db3b489cf4818388e350398c0c2a8c2935ffc2",
+  "previous_run_id": "2027-01-02_151538Z_nxh-w9-13-seed-v0030_3eae723",
+  "run_id": "2027-01-02_151539Z_nxh-w9-13-win-smoke_3eae723",
+  "schema": "nexus.history-test.manifest.v1",
+  "verdict": "fail"
+}

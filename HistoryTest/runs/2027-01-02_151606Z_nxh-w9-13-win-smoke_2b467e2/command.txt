@@ -1,0 +1,1 @@
+python -c import os,runpy; runpy.run_path(os.path.join(os.environ['TEMP'],'blood-v0.0.30-verify','smoke.py'), run_name='__main__')

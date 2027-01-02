@@ -12,9 +12,10 @@ Implements three read-only, fail-closed gates:
     `needs`/`fails`/`provide` keys while rejecting empty, oversized, duplicate,
     invalid-UTF-8, BOM, or control-character payloads.
   - `preflight_seed_v0030_upgrade` (`NXH-W9-13`): reads `.github/release/seed.json`
-    strictly read-only (NEVER mutating it), reports the current pin (`v0.0.28`),
-    flags all 15 published upstream GHSAs affecting `<= 0.0.28` (11 fixed in
-    `0.0.29` incl. 2 critical, 4 fixed in `0.0.30`; `cve_id` unassigned), and
+    strictly read-only (NEVER mutating it), reports the current pin,
+    lists the published upstream GHSAs where published advisories affect
+    versions below `0.0.30` (https://github.com/anomalyco/blood/security/advisories;
+    `cve_id` unassigned), and
     checks whether a candidate `>= v0.0.30` manifest contains valid distinct
     SHA-256 digests for all 4 required platforms (`linux-arm64`, `linux-x86_64`,
     `macos-arm64`, `windows-x86_64`).
@@ -92,7 +93,9 @@ _LLMS_KEY_LINE_RE = re.compile(
 _LLMS_LIST_ITEM_RE = re.compile(r"^[ \t]+(?:[-*])[ \t]+(.+?)[ \t]*\Z")
 _ZERO_SHA256 = "0" * 64
 
-# 15 published upstream anomalyco/blood GitHub Security Advisories affecting <= 0.0.28.
+# Published upstream anomalyco/blood GitHub Security Advisories:
+# published advisories affect versions below 0.0.30
+# (https://github.com/anomalyco/blood/security/advisories).
 # Snapshot recorded in docs/UPSTREAM-BLOOD-SYNC-LEDGER.md (`cve_id` unassigned in GitHub API).
 BLOOD_LE_0_0_28_ADVISORIES: tuple[dict[str, Any], ...] = (
     {
@@ -166,6 +169,14 @@ BLOOD_LE_0_0_28_ADVISORIES: tuple[dict[str, Any], ...] = (
         "patched_in": "0.0.29",
         "cve_id": None,
         "summary": "pkg/grpc and pkg/jwt index untrusted stream IDs and JSON keys in unseeded Map/Set",
+    },
+    {
+        "ghsa_id": "GHSA-hh62-5ghf-rc9x",
+        "severity": "medium",
+        "affected": "<= 0.0.28",
+        "patched_in": "0.0.29",
+        "cve_id": None,
+        "summary": "Generated Protobuf decoders can overflow the stack on nested messages below max_depth",
     },
     {
         "ghsa_id": "GHSA-7gx4-v2c3-hjjc",
@@ -472,7 +483,8 @@ def audit_binary_net_seal(
         elif parsed_bv < MIN_PATCHED_BLOOD_VERSION:
             errors.append(
                 f"vulnerable Blood version {blood_version!r} rejected; "
-                "NXH-W9-01 requires >= v0.0.30 past 15 published <= 0.0.28 GHSAs"
+                "NXH-W9-01 requires >= v0.0.30 (published advisories affect versions below 0.0.30: "
+                "https://github.com/anomalyco/blood/security/advisories)"
             )
 
     return {
@@ -623,9 +635,10 @@ def preflight_seed_v0030_upgrade(
 ) -> dict[str, Any]:
     """Read-only preflight audit for upgrading `.github/release/seed.json` (`NXH-W9-13`).
 
-    NEVER modifies `seed.json`. Reports the current pin, flags all 15 published
-    upstream GHSAs affecting `<= 0.0.28` (`11` fixed in `0.0.29` incl. 2 critical,
-    `4` fixed in `0.0.30`; `cve_id` unassigned), and verifies that an optional
+    NEVER modifies `seed.json`. Reports the current pin, lists the published
+    upstream GHSAs (published advisories affect versions below 0.0.30:
+    https://github.com/anomalyco/blood/security/advisories; `cve_id` unassigned),
+    and verifies that an optional
     candidate `>= v0.0.30` manifest contains distinct valid lowercase SHA-256
     digests for all 4 required platforms before permitting a future pin bump.
     """
@@ -707,7 +720,9 @@ def preflight_seed_v0030_upgrade(
                 candidate_tag = raw_ctag
                 if parsed_cand < MIN_PATCHED_BLOOD_VERSION:
                     candidate_errors.append(
-                        f"candidate tag {raw_ctag!r} must be >= v0.0.30 to clear all 15 published <= 0.0.28 GHSAs"
+                        f"candidate tag {raw_ctag!r} must be >= v0.0.30 "
+                        "(published advisories affect versions below 0.0.30: "
+                        "https://github.com/anomalyco/blood/security/advisories)"
                     )
             cand_sha_map = cand_obj.get("sha256")
             if isinstance(cand_sha_map, dict):

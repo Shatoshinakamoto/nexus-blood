@@ -1,0 +1,14 @@
+=== version (exit=0) ===
+blood 0.0.30 (#29ac5249, store vintage #0a10e4f8)
+=== check_version (exit=0) ===
+ok: check
+=== check_skill_drift (exit=0) ===
+ok: check
+=== test_native (exit=0) ===
+ok listed=0 picked=2 executed=1 passed=2 failed=0 skipped=0 refused=0 cached=1
+query-v2 test scope=reaching
+std.text_tests.seed builds inline and heap strings (depth 0, Direct) native
+  pass cases=8
+std.text_tests.tape builds inline and heap strings (depth 0, Direct) vm
+  pass cases=8
+ok listed=0 picked=97 executed=26 passed=97 failed=0 skipped=0 refused=0 cached=71

@@ -199,19 +199,33 @@ class TestSealAndLlmsTxtAudit(unittest.TestCase):
         self.assertEqual(before_bytes, after_bytes, "seed.json must never be mutated!")
         self.assertTrue(res["ok"], res["errors"])
         self.assertFalse(res["pin_mutated"])
-        self.assertEqual(res["current_tag"], "v0.0.28")
-        self.assertTrue(res["vulnerable_to_advisories"])
+        self.assertEqual(res["current_tag"], "v0.0.30")
+        self.assertFalse(res["vulnerable_to_advisories"])
         self.assertFalse(res["upgrade_allowed"])
         self.assertEqual(res["advisory_summary"], {
-            "total": 15,
-            "fixed_in_0_0_29": 11,
+            "total": 16,
+            "fixed_in_0_0_29": 12,
             "critical_in_0_0_29": 2,
             "fixed_in_0_0_30": 4,
             "cve_id_assigned": 0,
             "cve_status": "unassigned",
         })
-        self.assertEqual(len(res["advisories"]), 15)
+        self.assertEqual(len(res["advisories"]), 16)
+        self.assertIn("GHSA-hh62-5ghf-rc9x", {a["ghsa_id"] for a in res["advisories"]})
         self.assertTrue(all(a["cve_id"] is None for a in res["advisories"]))
+
+        # Older v0.0.28 seed is flagged as affected by advisories below 0.0.30.
+        with tempfile.TemporaryDirectory() as tmp:
+            old_seed = Path(tmp) / "seed.json"
+            old_seed.write_text(json.dumps({
+                "tag": "v0.0.28",
+                "sha256": {p: _hex(f"v0.0.28-{p}") for p in audit.REQUIRED_SEED_PLATFORMS},
+            }), encoding="utf-8")
+            res_old = audit.preflight_seed_v0030_upgrade(seed_path=old_seed)
+            self.assertTrue(res_old["ok"], res_old["errors"])
+            self.assertEqual(res_old["current_tag"], "v0.0.28")
+            self.assertTrue(res_old["vulnerable_to_advisories"])
+            self.assertFalse(res_old["upgrade_allowed"])
 
     def test_preflight_seed_v0030_upgrade_validates_candidate_manifest(self) -> None:
         good_cand = {

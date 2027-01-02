@@ -1,0 +1,5 @@
+
+  File "<string>", line 1
+    import os, subprocess, sys; t = os.path.join(os.environ[TEMP], blood-v0.0.30-verify); b = os.path.join(t, win, bin, blood.exe); s = os.path.join(t, store); vc = rC:\Program
+                                                                   ^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

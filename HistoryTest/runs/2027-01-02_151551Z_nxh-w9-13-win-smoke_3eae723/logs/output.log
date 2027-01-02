@@ -1,0 +1,9 @@
+=== version (exit=0) ===
+blood 0.0.30 (#29ac5249, store vintage #0a10e4f8)
+=== check_version (exit=0) ===
+ok: check
+=== check_skill_drift (exit=0) ===
+ok: check
+=== test_native (exit=1) ===
+'\"C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvars64.bat\"' is not recognized as an internal or external command,
+operable program or batch file.

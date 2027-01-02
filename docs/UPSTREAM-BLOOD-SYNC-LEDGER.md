@@ -593,12 +593,12 @@ Every commit in `anomalyco/blood` `c6964784765195d7b107315b782e78f0e73bb0f3..a4d
 
 ## `Blood 0.0.28` Security Advisory Audit (`NXH-W9-01` / Video 35)
 
-- **Pin gap verified (`2027-01-02`):**
-  - `projects/bloodv2/.github/release/seed.json` currently pins compiler bootstrap seed tag **`v0.0.28`**, and Video 35 reference `Heman10x-NGU/llama.blood` also targets **`Blood 0.0.28`**.
+- **Seed updated (`2027-01-02`, `NXH-W9-13` / `NXH-W11-03`):**
+  - Previously, `projects/bloodv2/.github/release/seed.json` pinned compiler bootstrap seed tag **`v0.0.28`**, and Video 35 reference `Heman10x-NGU/llama.blood` also targets **`Blood 0.0.28`**.
   - Upstream `anomalyco/blood` `dev` at `a4de24694d83140db877dad64d166f2b31c848f4` already pins **`v0.0.30`** in `.github/release/seed.json`.
   - Release tag ancestry checked via GitHub API: `v0.0.28` (`c3b7430d145ebedb7248e0b92a86780d14c8c211`) is a direct ancestor of `c69647847651` (`1749` ahead, `0` behind); release tag `v0.0.30` (`c28f09053cb2fdabfd3bd6ee6aa8222ad3614309`) is on a release branch diverged from `dev` `a4de24694d83` (`1185` ahead, `20` behind).
-  - **Bootstrap upgrade gate:** `.github/release/seed.json` is intentionally **not** bumped in Wave W9-A without downloading, verifying SHA-256 checksums, and running multi-OS compiler bootstrap checks for `v0.0.30`. Experimental Blood remains `default_enabled: false` on Windows.
-- **Published upstream GitHub Security Advisories affecting `<= 0.0.28` (15 total; `cve_id` unassigned in GitHub API snapshot — no CVE numbers invented):**
+  - **Seed bump (`v0.0.28 -> v0.0.30`):** On `2027-01-02`, all 4 official `v0.0.30` archives and `SHA256SUMS.txt` were downloaded from `https://github.com/anomalyco/blood/releases/download/v0.0.30/` and independently verified via local Python `hashlib.sha256` against both `SHA256SUMS.txt` and GitHub API asset `digest` values (exact 3-way match on all 4). `.github/release/seed.json` and `skills/blood/SKILL.md` (lines 18 and 178) were updated together to `v0.0.30`. Reachability of these advisories during builds has not been checked. Platform build/test status: `windows-x86_64` exercised locally; `linux-arm64`, `linux-x86_64`, and `macos-arm64` **not built locally**. Experimental Blood remains `default_enabled: false` on Windows.
+- **Published upstream GitHub Security Advisories (`https://github.com/anomalyco/blood/security/advisories`):** published advisories affect versions below `0.0.30`; none affects `0.0.30` (re-checked `2027-01-02`: 16 entries affect `<= 0.0.28`, 4 of them also `<= 0.0.29`; `GHSA-hh62-5ghf-rc9x` added below; `cve_id` unassigned in GitHub API snapshot — no CVE numbers invented):
 
 | GHSA ID | Severity | Affected → Patched | Summary |
 |---|---|---|---|
@@ -611,6 +611,7 @@ Every commit in `anomalyco/blood` `c6964784765195d7b107315b782e78f0e73bb0f3..a4d
 | `GHSA-fh5c-w35h-j4m2` | high | `<= 0.0.28` → `0.0.29` | `pkg/http/h2` and `pkg/grpc` do not bound aggregate retained inbound headers across open streams |
 | `GHSA-mqvp-pjv7-rg64` | high | `<= 0.0.28` → `0.0.29` | `pkg/git` parses commit and tag headers with last-wins semantics instead of positional order |
 | `GHSA-g8fj-h9pw-wf75` | medium | `<= 0.0.28` → `0.0.29` | `pkg/grpc` and `pkg/jwt` index untrusted stream IDs and JSON keys in unseeded Map/Set |
+| `GHSA-hh62-5ghf-rc9x` | medium | `<= 0.0.28` → `0.0.29` | Generated Protobuf decoders can overflow the stack on nested messages below `max_depth` |
 | `GHSA-7gx4-v2c3-hjjc` | medium | `<= 0.0.28` → `0.0.29` | `blood rewrite --apply` can execute filter commands from a repository's `.git/config` |
 | `GHSA-v33x-2cfc-g365` | low | `<= 0.0.28` → `0.0.29` | `pkg/quic` indexes peer-chosen connection IDs in an unseeded `std.Map` |
 | `GHSA-q6xh-4cr9-gqgc` | high | `<= 0.0.29` → `0.0.30` | Rebinding a borrowed-mode local can leave inline slot borrows active in safe code |
@@ -659,7 +660,7 @@ Every commit in `anomalyco/blood` `a4de24694d83140db877dad64d166f2b31c848f4..c60
 
 - **`tools/bv2emit/bv2_ir_v2.py` (`NXH-OSS-03`):** Rich IR v2 supporting `struct` records (including 0-field unit structs), tagged `enum` variants (with static edge pruning), fuel-bounded `while`/`for` loops (`<= 1_000_000`), checked `Scalar.range` casts, finite IEEE-754 float ops, `wasm32`-safe `u8`/`u16` narrow shifts, UTF-8 string constants, transparent C wrappers, content-addressed bundle pack/verify, and `@generated sha256:<hex>` stamps (`adapter_stamp.py` / `BV2-ENT-19`), transpiling to all **20 canonical `BV2-IR` targets** (`rust`, `rust_nostd`, `c`, `c_freestanding`, `cpp`, `go`, `ts`, `python`, `java`, `csharp`, `zig`, `wgsl`, `sql`, `powershell`, `wat`, `glsl`, `llvm_ir`, `sh`, `awk`, `x86_64_asm`) plus `js` legacy alias. (Coexists alongside legacy `bv2ir_v2.py`.)
 - **`tools/bv2emit/bv2_gui_wizard.py` (`NXH-CON-08`):** `<1s` read-only JSON GUI wizard descriptor returning `detected_stacks`, `license_posture` (with GPL/AGPL copyleft boundary flag), `tier0_commands`, `CCR-3` pickers, and `verification_handoff` carrying the honest `"sandbox_verified_only"` badge.
-- **`tools/bv2emit/seal_and_llms_txt_audit.py` (`NXH-W9-01`, `NXH-W8-11`, `NXH-W9-13`):** Read-only, fail-closed pure-stdlib audit helpers (`audit_binary_net_seal`, `validate_pack_llms_txt`, `preflight_seed_v0030_upgrade`) enforcing `.Net`/companion SHA-256 + signing + deny-by-default network capability + `>= v0.0.30` checks, strict `< 2 KiB` offline `llms.txt` (`needs`/`fails`/`provide`) validation, and non-mutating `.github/release/seed.json` `v0.0.28 -> >= v0.0.30` preflight reporting all 15 published GHSAs (`cve_id` unassigned) and requiring all 4 distinct platform SHA-256 digests.
+- **`tools/bv2emit/seal_and_llms_txt_audit.py` (`NXH-W9-01`, `NXH-W8-11`, `NXH-W9-13`):** Read-only, fail-closed pure-stdlib audit helpers (`audit_binary_net_seal`, `validate_pack_llms_txt`, `preflight_seed_v0030_upgrade`) enforcing `.Net`/companion SHA-256 + signing + deny-by-default network capability + `>= v0.0.30` checks, strict `< 2 KiB` offline `llms.txt` (`needs`/`fails`/`provide`) validation, and non-mutating `.github/release/seed.json` preflight referencing published advisories affecting versions below `0.0.30` (`https://github.com/anomalyco/blood/security/advisories`; `cve_id` unassigned) and requiring all 4 distinct platform SHA-256 digests.
 
 ## Verification Command
 
